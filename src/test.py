@@ -107,7 +107,7 @@ class Testing_ENV:
         print("AI space fighter is destroyed!")
         self.enemy.hp = 10
         self.enemy.alive = True
-        self.simu_player.hp = 5
+        self.simu_player.hp = 3
         self.simu_player.alive = True
         flag = True
       # generate visible testing process
@@ -121,7 +121,7 @@ class Testing_ENV:
         eb.draw(self.screen)
       
       font = pygame.font.Font(None, 36)
-      text = font.render(f"HP: {self.enemy.hp}  time: {int(time.time()-self.start)}  Simu-player HP: {self.simu_player.hp}",
+      text = font.render(f"HP: {self.enemy.hp}  Simu-player HP: {self.simu_player.hp}",
                           True,
                           (255, 255, 255)
                           )
